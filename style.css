@@ -1,0 +1,95 @@
+html {
+    height:100%;
+}
+
+body{
+    background-color: black;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    
+    
+}
+
+header {
+    width: 100%;
+    max-width: 1024px;
+    height: 118px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+header img {
+    height:118px;
+    width:auto
+}
+
+nav {
+
+    width: 100%;
+    max-width: 500px;
+    height: 30px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+nav a {
+    color: white;
+    font-size: 20px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.logo-container {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+}
+
+.logo-container video {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.logo-container img {
+   position: absolute;
+    max-width: 600px;
+    width: 90%;
+    z-index: 2;   
+    top: 50%;
+    left: 50%; 
+    transform: translate(-50%, -50%);
+}
+
+footer {
+font-family:'Courier New', Courier, monospace, Haettenschweiler, sans-serif;
+font-size: 15px;
+color: white;
+text-align: center;
+margin-top: 40px;
+}
+
+footer p {
+    margin: 2px 0;
+}
+
+@media (max-width: 600px) {
+
+    header {
+        height: auto;
+    }
+
+}

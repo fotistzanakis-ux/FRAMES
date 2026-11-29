@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photos</title>
+    <meta name="description" content="Photos of ska/rocksteady act Frames">
+    <link rel="stylesheet" href="photos.css">
+</head>
+    
+<body>
+    <div class="container"></div>
+
+<header>
+<img src="images/FRAMES-logo-cropped.png">
+</header>
+
+<nav>
+        <a href="index.html" style="color:white; background-color:black;">HOME</a>
+        <a href="Stream.html" style="color: black; background-color: white;">STREAM</a> 
+        <a href="photos.html" style="color:white; background-color:black;">PHOTOS</a>
+        <a href="about.html" style="color: black; background-color: white;">ABOUT</a>
+        <a href="Contact.html" style="color: white; background-color: black;">CONTACT</a> 
+</nav>
+<main class="slideshow">
+
+    <div class="slide">
+    <img src="images/suit.jpeg" alt="Frames before a gig"></div>
+    <div class="slide">
+        <img src="images/kassetas.jpeg" alt="Frames at the studio with Yiannis Kassetas and Thanos Amorginos">
+    </div>
+    <div class="slide">
+        <img src="images/studio2.jpeg" alt="Frames at the studio with Adonis Goulielmos">
+    </div>
+    <div class="slide">
+        <img src="images/thomaidis.jpeg" alt="Frames at the studio with Kostas Thomaidis De Traces">
+    </div>
+    <div class="slide">
+        <img src="images/studio3.jpeg" alt="Frames at the studio with Kostas Thomaidis De Traces">
+    </div>
+    <div class="slide">
+        <img src="images/studio4.jpeg" alt="Frames at the studio with Kostas Thomaidis De Traces">
+    </div>
+    <div class="slide">
+        <img src="images/studio.jpeg" alt="Frames at the studio">
+    </div>
+<button class="prev">&#10094;</button>
+<button class="next">&#10095;</button>
+
+</main>
+
+
+
+<footer>
+<p>© 2026 FRAMES — Athens, Greece</p>
+<p>Follow me on <a href="https://www.instagram.com/framesmuzik/" target="_blank" style="color: inherit;">Instagram</a></p>
+</footer>  
+
+<script>
+           let slides = document.querySelectorAll('.slide');
+    let currentSlide = 0;
+
+    slides[currentSlide].classList.add('active');
+
+    function showSlide(index) {
+        slides[currentSlide].classList.remove('active');
+
+        currentSlide = index;
+
+        if (currentSlide >= slides.length) {
+            currentSlide = 0;
+        }
+
+        if (currentSlide < 0) {
+            currentSlide = slides.length - 1;
+        }
+
+        slides[currentSlide].classList.add('active');
+    }
+
+    document.querySelector('.next').addEventListener('click', () => {
+        showSlide(currentSlide + 1);
+    });
+
+    document.querySelector('.prev').addEventListener('click', () => {
+        showSlide(currentSlide - 1);
+    });
+
+    
+    </script>
+</body>
+</html>

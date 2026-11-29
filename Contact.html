@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Page</title>
+    <meta name="description" content="Contact ska/rocksteady act Frames">
+    <link rel="stylesheet" href="contactstyle.css">
+</head>
+<body>
+<header>
+<img src="images/FRAMES-logo-cropped.png">
+</header>
+<nav>
+        <a href="index.html" style="color:white; background-color:black;">HOME</a>
+        <a href="Stream.html" style="color: black; background-color: white;">STREAM</a> 
+        <a href="photos.html" style="color:white; background-color:black;">PHOTOS</a>
+        <a href="about.html" style="color: black; background-color: white;">ABOUT</a>
+        <a href="Contact.html" style="color: white; background-color: black;">CONTACT</a> 
+</nav>
+
+<form action="https://api.web3forms.com/submit" method="POST">
+
+    <input type="hidden" name="access_key" value="70bcc069-791e-4177-8bd5-761175bf584d">
+
+    <label for="name" class="name">Name</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email" class="email">Email</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="message" class="message">Message</label>
+    <textarea id="message" name="message" required></textarea>
+
+    <input type="hidden" name="redirect" value="https://web3forms.com/success">
+
+    <button type="submit">SEND</button>
+
+</form>
+<footer>
+<p>© 2026 FRAMES — Athens, Greece</p>
+<p>Follow me on <a href="https://www.instagram.com/framesmuzik/" target="_blank" style="color: inherit;">Instagram</a></p>
+</footer>  
+</body>
+</html>

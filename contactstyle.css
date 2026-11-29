@@ -1,0 +1,119 @@
+html {
+    height:100%;
+}
+
+@font-face {
+  font-family: 'stencil';
+  src: url(fonts/STENCIL.TTF) format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body{
+    background-color: black;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-image: url(images/background.webp);
+}
+
+header {
+    background-color: rgba(255, 255, 255, 0);
+    width: 100%;
+    max-width: 1024px;
+    height: 118px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+header img {
+    height:118px;
+    width:auto;
+    text-align: center;
+}
+
+nav {
+    width: 100%;
+    max-width: 500px;
+    height: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    padding-top: 10px;
+}
+
+nav a {
+    color: rgb(7, 7, 7);
+    font-size: 20px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+form {
+    max-width: 500px;
+    margin: 40px auto;
+    text-align: left;
+}
+
+form label {
+    display: block;
+    color: white;
+    margin-bottom: 5px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+    background: rgba(0, 0, 0, 0.6);
+    border: 2px solid white;
+    color: white;
+    padding: 10px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+form textarea {
+    height: 150px;
+    resize: vertical;
+}
+form button {
+    background: black;
+    color: white;
+    border: 2px solid white;
+    padding: 10px 30px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 20px;
+    cursor: pointer;
+}
+form button:hover {
+    background: white;
+    color: black;
+}
+
+.name{ 
+    font-family: 'stencil', sans-serif;
+}
+
+.email {
+    font-family: 'stencil', sans-serif;
+}
+
+.message {
+    font-family: 'stencil', sans-serif;
+}
+footer {
+background-color: black;
+font-family:'Courier New', Courier, monospace, Haettenschweiler, sans-serif;
+font-size: 15px;
+color: white;
+text-align: center;
+margin-top: 48px;
+}
+
+footer p {
+    font-family: 'Courier New', Courier, monospace;
+    margin: 2px 0;
+}
