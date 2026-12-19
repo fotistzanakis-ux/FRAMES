@@ -1,92 +1,114 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Photos</title>
-    <meta name="description" content="Photos of ska/rocksteady act Frames">
+
+    <title>FRAMES Photos | Ska &amp; Rocksteady Music from Athens</title>
+
+    <meta name="description" content="Explore photos of FRAMES, an independent ska, rocksteady and reggae music project from Athens, Greece, featuring recording sessions, musical collaborations and behind-the-scenes moments.">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="FRAMES Photos | Ska &amp; Rocksteady Music from Athens">
+    <meta property="og:description" content="Behind the scenes with FRAMES. Explore studio sessions, musical collaborations and photos of the Athens-based ska and rocksteady project.">
+    <meta property="og:image" content="images/suit.jpeg">
+    <meta property="og:site_name" content="FRAMES">
+
     <link rel="stylesheet" href="photos.css">
 </head>
-    
+
 <body>
+
     <div class="container"></div>
 
-<header>
-<img src="images/FRAMES-logo-cropped.png">
-</header>
+    <header>
+        <img src="images/FRAMES-logo-cropped.png" alt="FRAMES – Ska and Rocksteady music from Athens, Greece">
+    </header>
 
-<nav>
+    <nav>
         <a href="index.html" style="color:white; background-color:black;">HOME</a>
-        <a href="Stream.html" style="color: black; background-color: white;">STREAM</a> 
-        <a href="photos.html" style="color:white; background-color:black;">PHOTOS</a>
-        <a href="about.html" style="color: black; background-color: white;">ABOUT</a>
-        <a href="Contact.html" style="color: white; background-color: black;">CONTACT</a> 
-</nav>
-<main class="slideshow">
+        <a href="Stream.html" style="color:black; background-color:white;">STREAM</a>
+        <a href="photos.html" aria-current="page" style="color:white; background-color:black;">PHOTOS</a>
+        <a href="About.html" style="color:black; background-color:white;">ABOUT</a>
+        <a href="Contact.html" style="color:white; background-color:black;">CONTACT</a>
+    </nav>
 
-    <div class="slide">
-    <img src="images/suit.jpeg" alt="Frames before a gig"></div>
-    <div class="slide">
-        <img src="images/kassetas.jpeg" alt="Frames at the studio with Yiannis Kassetas and Thanos Amorginos">
-    </div>
-    <div class="slide">
-        <img src="images/studio2.jpeg" alt="Frames at the studio with Adonis Goulielmos">
-    </div>
-    <div class="slide">
-        <img src="images/thomaidis.jpeg" alt="Frames at the studio with Kostas Thomaidis De Traces">
-    </div>
-    <div class="slide">
-        <img src="images/studio3.jpeg" alt="Frames at the studio with Kostas Thomaidis De Traces">
-    </div>
-    <div class="slide">
-        <img src="images/studio4.jpeg" alt="Frames at the studio with Kostas Thomaidis De Traces">
-    </div>
-    <div class="slide">
-        <img src="images/studio.jpeg" alt="Frames at the studio">
-    </div>
-<button class="prev">&#10094;</button>
-<button class="next">&#10095;</button>
+    <main class="slideshow">
 
-</main>
+        <h1 class="visually-hidden">FRAMES – Photos and Behind the Scenes</h1>
 
+        <div class="slide active" aria-hidden="false">
+            <img src="images/suit.jpeg" alt="FRAMES before a gig">
+        </div>
 
+        <div class="slide" aria-hidden="true">
+            <img src="images/IMG_0771.jpeg" alt="Behind the scenes with FRAMES before a gig">
+        </div>
 
-<footer>
-<p>© 2026 FRAMES — Athens, Greece</p>
-<p>Follow me on <a href="https://www.instagram.com/framesmuzik/" target="_blank" style="color: inherit;">Instagram</a></p>
-</footer>  
+        <div class="slide" aria-hidden="true">
+            <img src="images/IMG_0772.jpeg" alt="FRAMES before a live performance">
+        </div>
 
-<script>
-           let slides = document.querySelectorAll('.slide');
-    let currentSlide = 0;
+        <div class="slide" aria-hidden="true">
+            <img src="images/kassetas.jpeg" alt="FRAMES in the studio with Yiannis Kassetas and Thanos Amorginos">
+        </div>
 
-    slides[currentSlide].classList.add('active');
+        <div class="slide" aria-hidden="true">
+            <img src="images/studio2.jpeg" alt="FRAMES in the studio with Adonis Goulielmos">
+        </div>
 
-    function showSlide(index) {
-        slides[currentSlide].classList.remove('active');
+        <div class="slide" aria-hidden="true">
+            <img src="images/thomaidis.jpeg" alt="FRAMES in the studio with Kostas Thomaidis of De Traces">
+        </div>
 
-        currentSlide = index;
+        <div class="slide" aria-hidden="true">
+            <img src="images/studio3.jpeg" alt="FRAMES during a studio session with Kostas Thomaidis of De Traces">
+        </div>
 
-        if (currentSlide >= slides.length) {
-            currentSlide = 0;
+        <div class="slide" aria-hidden="true">
+            <img src="images/studio4.jpeg" alt="Behind the scenes of a FRAMES studio session with Kostas Thomaidis of De Traces">
+        </div>
+
+        <div class="slide" aria-hidden="true">
+            <img src="images/studio.jpeg" alt="FRAMES in the recording studio">
+        </div>
+
+        <button class="prev" type="button" aria-label="Previous photo">&#10094;</button>
+        <button class="next" type="button" aria-label="Next photo">&#10095;</button>
+
+    </main>
+
+    <script>
+        const slides = document.querySelectorAll('.slide');
+        let currentSlide = 0;
+
+        function showSlide(index) {
+            slides[currentSlide].classList.remove('active');
+            slides[currentSlide].setAttribute('aria-hidden', 'true');
+
+            currentSlide = index;
+
+            if (currentSlide >= slides.length) {
+                currentSlide = 0;
+            }
+
+            if (currentSlide < 0) {
+                currentSlide = slides.length - 1;
+            }
+
+            slides[currentSlide].classList.add('active');
+            slides[currentSlide].setAttribute('aria-hidden', 'false');
         }
 
-        if (currentSlide < 0) {
-            currentSlide = slides.length - 1;
-        }
+        document.querySelector('.next').addEventListener('click', () => {
+            showSlide(currentSlide + 1);
+        });
 
-        slides[currentSlide].classList.add('active');
-    }
-
-    document.querySelector('.next').addEventListener('click', () => {
-        showSlide(currentSlide + 1);
-    });
-
-    document.querySelector('.prev').addEventListener('click', () => {
-        showSlide(currentSlide - 1);
-    });
-
-    
+        document.querySelector('.prev').addEventListener('click', () => {
+            showSlide(currentSlide - 1);
+        });
     </script>
+
 </body>
 </html>

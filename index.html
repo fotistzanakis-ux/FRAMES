@@ -1,44 +1,69 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FRAMES HOME</title>
-    <meta name="description" content="Official page for ska/rocksteady act Frames">
+
+   <title>FRAMES | Ska &amp; Rocksteady from Athens, Greece</title>
+
+<meta name="description" content="FRAMES is a solo ska and rocksteady music project based in Athens, Greece. Explore original music, stream releases, browse photos and get in touch.">
+    <!-- Social Media Metadata -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="FRAMES">
+    <meta property="og:title" content="FRAMES | Ska &amp; Rocksteady from Athens, Greece">
+    <meta property="og:description" content="FRAMES is an independent solo ska and rocksteady music project based in Athens, Greece.">
+    
     <link rel="stylesheet" href="style.css">
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "MusicGroup",
+        "name": "FRAMES",
+        "description": "An independent solo ska and rocksteady music project based in Athens, Greece.",
+        "genre": [
+            "Ska",
+            "Rocksteady"
+        ],
+        "foundingLocation": {
+            "@type": "Place",
+            "name": "Athens, Greece"
+        },
+        "sameAs": [
+            "https://www.instagram.com/framesmuzik/"
+        ]
+    }
+    </script>
 </head>
 
 <body>
 
     <div class="container"></div>
 
-<header>
-<img src="images/0042572743_20 (1)-modified.png">
-</header>
+    <header>
+        <img src="images/0042572743_20 (1)-modified.png" alt="FRAMES official website artwork">
+    </header>
 
-<nav>
-        <a href="index.html" style="color:white; background-color:black;">HOME</a>
-        <a href="Stream.html" style="color: black; background-color: white;">STREAM</a> 
+    <nav aria-label="Main navigation">
+        <a href="index.html" aria-current="page" style="color:white; background-color:black;">HOME</a>
+        <a href="Stream.html" style="color:black; background-color:white;">STREAM</a>
         <a href="photos.html" style="color:white; background-color:black;">PHOTOS</a>
-        <a href="about.html" style="color: black; background-color: white;">ABOUT</a>
-        <a href="Contact.html" style="color: white; background-color: black;">CONTACT</a> 
-</nav>
+        <a href="About.html" style="color:black; background-color:white;">ABOUT</a>
+        <a href="Contact.html" style="color:white; background-color:black;">CONTACT</a>
+    </nav>
 
-<main>
+    <main>
+        <h1 class="visually-hidden">FRAMES – Ska and Rocksteady from Athens, Greece</h1>
 
- <div class="logo-container">
-    
-    <video autoplay muted loop playsinline><source src="images/the ska.mp4" type="video/mp4"></video>
-    <img src="images/Untitled_Artwork.png">
+        <div class="logo-container">
+            <img src="images/Untitled_Artwork.png" alt="FRAMES music logo">
+        </div>
+    </main>
 
-</div>
-</main>
-
-<footer>
-<p>© 2026 FRAMES — Athens, Greece</p>
-<p>Follow me on <a href="https://www.instagram.com/framesmuzik/" target="_blank" style="color: inherit;">Instagram</a></p>
-</footer>    
-    
+    <footer>
+        <p>Follow on <a href="https://www.instagram.com/framesmuzik/" target="_blank" rel="noopener noreferrer" style="color:inherit;">Instagram</a></p>
+    </footer>
 
 </body>
 </html>
