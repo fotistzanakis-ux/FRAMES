@@ -1,3 +1,5 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
 html {
     height:100%;
 }
@@ -46,7 +48,8 @@ nav {
 nav a {
     color: rgb(7, 7, 7);
     font-size: 20px;
-    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-family: 'Anton', Impact, sans-serif;
+    font-weight: 400;
     padding-left: 10px;
     padding-right: 10px;
 }
@@ -84,7 +87,8 @@ form button {
     color: white;
     border: 2px solid white;
     padding: 10px 30px;
-    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-family: 'Anton', Impact, sans-serif;
+    font-weight: 400;
     font-size: 20px;
     cursor: pointer;
 }
